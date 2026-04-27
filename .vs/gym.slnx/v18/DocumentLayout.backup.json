@@ -1,0 +1,155 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Vivobook\\Desktop\\ANUL3\\ii\\tema1\\gym\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8DD21DF8-B2F5-4D9C-AA2A-3D761DD1BC1F}|GymServer\\GymServer.csproj|c:\\users\\vivobook\\desktop\\anul3\\ii\\tema1\\gym\\gymserver\\data\\members.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8DD21DF8-B2F5-4D9C-AA2A-3D761DD1BC1F}|GymServer\\GymServer.csproj|solutionrelative:gymserver\\data\\members.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DD21DF8-B2F5-4D9C-AA2A-3D761DD1BC1F}|GymServer\\GymServer.csproj|c:\\users\\vivobook\\desktop\\anul3\\ii\\tema1\\gym\\gymserver\\controllers\\memberscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DD21DF8-B2F5-4D9C-AA2A-3D761DD1BC1F}|GymServer\\GymServer.csproj|solutionrelative:gymserver\\controllers\\memberscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DD21DF8-B2F5-4D9C-AA2A-3D761DD1BC1F}|GymServer\\GymServer.csproj|c:\\users\\vivobook\\desktop\\anul3\\ii\\tema1\\gym\\gymserver\\membru.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DD21DF8-B2F5-4D9C-AA2A-3D761DD1BC1F}|GymServer\\GymServer.csproj|solutionrelative:gymserver\\membru.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DD21DF8-B2F5-4D9C-AA2A-3D761DD1BC1F}|GymServer\\GymServer.csproj|c:\\users\\vivobook\\desktop\\anul3\\ii\\tema1\\gym\\gymserver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DD21DF8-B2F5-4D9C-AA2A-3D761DD1BC1F}|GymServer\\GymServer.csproj|solutionrelative:gymserver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DD21DF8-B2F5-4D9C-AA2A-3D761DD1BC1F}|GymServer\\GymServer.csproj|c:\\users\\vivobook\\desktop\\anul3\\ii\\tema1\\gym\\gymserver\\gymserver.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8DD21DF8-B2F5-4D9C-AA2A-3D761DD1BC1F}|GymServer\\GymServer.csproj|solutionrelative:gymserver\\gymserver.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DD21DF8-B2F5-4D9C-AA2A-3D761DD1BC1F}|GymServer\\GymServer.csproj|c:\\users\\vivobook\\desktop\\anul3\\ii\\tema1\\gym\\gymserver\\gymserver.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{8DD21DF8-B2F5-4D9C-AA2A-3D761DD1BC1F}|GymServer\\GymServer.csproj|solutionrelative:gymserver\\gymserver.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{502E1C3F-6B00-48DF-A5F5-5FE74879ADEB}|gym\\GymClient.csproj|c:\\users\\vivobook\\desktop\\anul3\\ii\\tema1\\gym\\gym\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{502E1C3F-6B00-48DF-A5F5-5FE74879ADEB}|gym\\GymClient.csproj|solutionrelative:gym\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{502E1C3F-6B00-48DF-A5F5-5FE74879ADEB}|gym\\GymClient.csproj|c:\\users\\vivobook\\desktop\\anul3\\ii\\tema1\\gym\\gym\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{502E1C3F-6B00-48DF-A5F5-5FE74879ADEB}|gym\\GymClient.csproj|solutionrelative:gym\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Membru.cs",
+              "DocumentMoniker": "C:\\Users\\Vivobook\\Desktop\\ANUL3\\ii\\tema1\\gym\\GymServer\\Membru.cs",
+              "RelativeDocumentMoniker": "GymServer\\Membru.cs",
+              "ToolTip": "C:\\Users\\Vivobook\\Desktop\\ANUL3\\ii\\tema1\\gym\\GymServer\\Membru.cs",
+              "RelativeToolTip": "GymServer\\Membru.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T09:48:06.921Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Vivobook\\Desktop\\ANUL3\\ii\\tema1\\gym\\GymServer\\Program.cs",
+              "RelativeDocumentMoniker": "GymServer\\Program.cs",
+              "ToolTip": "C:\\Users\\Vivobook\\Desktop\\ANUL3\\ii\\tema1\\gym\\GymServer\\Program.cs",
+              "RelativeToolTip": "GymServer\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T09:17:33.049Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "members.json",
+              "DocumentMoniker": "C:\\Users\\Vivobook\\Desktop\\ANUL3\\ii\\tema1\\gym\\GymServer\\Data\\members.json",
+              "RelativeDocumentMoniker": "GymServer\\Data\\members.json",
+              "ToolTip": "C:\\Users\\Vivobook\\Desktop\\ANUL3\\ii\\tema1\\gym\\GymServer\\Data\\members.json",
+              "RelativeToolTip": "GymServer\\Data\\members.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-07T09:22:51.29Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MembersController.cs",
+              "DocumentMoniker": "C:\\Users\\Vivobook\\Desktop\\ANUL3\\ii\\tema1\\gym\\GymServer\\Controllers\\MembersController.cs",
+              "RelativeDocumentMoniker": "GymServer\\Controllers\\MembersController.cs",
+              "ToolTip": "C:\\Users\\Vivobook\\Desktop\\ANUL3\\ii\\tema1\\gym\\GymServer\\Controllers\\MembersController.cs",
+              "RelativeToolTip": "GymServer\\Controllers\\MembersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T09:50:28.927Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GymServer",
+              "DocumentMoniker": "C:\\Users\\Vivobook\\Desktop\\ANUL3\\ii\\tema1\\gym\\GymServer\\GymServer.csproj",
+              "RelativeDocumentMoniker": "GymServer\\GymServer.csproj",
+              "ToolTip": "C:\\Users\\Vivobook\\Desktop\\ANUL3\\ii\\tema1\\gym\\GymServer\\GymServer.csproj",
+              "RelativeToolTip": "GymServer\\GymServer.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-07T09:32:36.028Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GymServer.http",
+              "DocumentMoniker": "C:\\Users\\Vivobook\\Desktop\\ANUL3\\ii\\tema1\\gym\\GymServer\\GymServer.http",
+              "RelativeDocumentMoniker": "GymServer\\GymServer.http",
+              "ToolTip": "C:\\Users\\Vivobook\\Desktop\\ANUL3\\ii\\tema1\\gym\\GymServer\\GymServer.http",
+              "RelativeToolTip": "GymServer\\GymServer.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-04-07T09:14:20.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FormMain.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Vivobook\\Desktop\\ANUL3\\ii\\tema1\\gym\\gym\\FormMain.cs",
+              "RelativeDocumentMoniker": "gym\\FormMain.cs",
+              "ToolTip": "C:\\Users\\Vivobook\\Desktop\\ANUL3\\ii\\tema1\\gym\\gym\\FormMain.cs [Design]",
+              "RelativeToolTip": "gym\\FormMain.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T09:03:01.987Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FormMain.cs",
+              "DocumentMoniker": "C:\\Users\\Vivobook\\Desktop\\ANUL3\\ii\\tema1\\gym\\gym\\FormMain.cs",
+              "RelativeDocumentMoniker": "gym\\FormMain.cs",
+              "ToolTip": "C:\\Users\\Vivobook\\Desktop\\ANUL3\\ii\\tema1\\gym\\gym\\FormMain.cs",
+              "RelativeToolTip": "gym\\FormMain.cs",
+              "ViewState": "AgIAAF8BAAAAAAAAAAAAwHQBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T17:58:50.753Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
